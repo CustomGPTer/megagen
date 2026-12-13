@@ -10,7 +10,42 @@
 
 ## About MegaGen
 
-MegaGen is a free Android player for the Sega game files you own: Mega Drive, Mega CD, 32X, Master System, Game Gear, SG-1000 and Pico. A six-button pad you design, save states with pictures, run-ahead, CRT and composite looks, light gun and mouse by touch, and two-phone play over Wi-Fi. No games included, no adverts, no account.
+MegaGen plays the Mega Drive, Mega CD, 32X, Master System, Game Gear, SG-1000 and Pico game files you own: a six-button pad you design, save states with pictures, run-ahead, CRT and composite looks, light gun and mouse by touch, and two-phone play over Wi-Fi. No games come with it.
+
+### Every Sega system
+
+- **Seven systems:** Mega Drive and Genesis, Mega CD and Sega CD, 32X, Master System, Game Gear, SG-1000 and Pico, in one library.
+- **Mega CD:** Discs as cue with tracks, CHD or ISO, multi-disc playlists with Change disc, and a guided screen for your console's BIOS.
+- **Lock-on and music:** Sonic & Knuckles lock-on, Game Genie and Action Replay files you add, and MSU-MD CD soundtracks.
+- **Recognised by contents:** Systems, regions and six-button support are read from each game file, with an offline catalogue of 4,380 games.
+
+### Saves and speed
+
+- **Nine slots with pictures:** Plus three automatic saves. Each slot shows the moment, the date and an optional name.
+- **Continue:** Opens on the exact moment you left, from the Play page.
+- **Run-ahead:** Answers your buttons a frame sooner than the console did. On by default, except for 32X and Pico.
+- **Rewind and 2×:** Hold to rewind a mistake, hold to play at double speed. Rewind is off until you switch it on.
+
+### Controls
+
+- **Controller Studio:** 14 finishes, four arrangements, accent colours, sizes, opacity and every control dragged where you want it.
+- **The right pad for each game:** Six buttons, three buttons or two, chosen by the game and changed per game.
+- **Six-button controllers:** Sega-style pads are recognised with C and Z where they belong; any controller can be set up in eight presses.
+- **Light gun and mouse:** Aim a Menacer or Justifier by touching the picture, or drag to move the Sega Mouse. Team Player and 4-Way Play for four players.
+
+### The picture and sound
+
+- **Five looks:** Sharp, Smooth, Original, Composite blend (the console's own TV blend) and CRT, for all games or one.
+- **Game Gear:** An original handheld frame and the soft ghosting of the real LCD.
+- **Sound chip:** The most accurate FM sound, as the first console or the later model, and Master System FM sound.
+- **Sprite flicker and 50 Hz:** Keep the original flicker or remove it, and play European games at 50 or 60 Hz.
+
+### Two phones and privacy
+
+- **Two-phone play:** Same Wi-Fi or a hotspot. The phones find each other, stay frame for frame in step and fix themselves if they drift.
+- **Backups:** Saves only or everything, in one file, with an optional password.
+- **App lock:** An optional PIN or fingerprint.
+- **Send the app:** Quick Share, Bluetooth, or a code a friend scans to download MegaGen straight from your phone.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#megagen).
 
