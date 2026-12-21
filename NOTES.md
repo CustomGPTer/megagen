@@ -1,14 +1,9 @@
-MegaGen 1.0.0 is the first release: a private player for the Sega games you own.
+MegaGen 1.0.1: fixes for saves and controls.
 
-- **Seven systems in one app:** Mega Drive and Genesis, Mega CD and Sega CD, 32X, Master System, Game Gear, SG-1000 and Pico, with Genesis Plus GX and PicoDrive.
-- **Play page:** Continue playing opens on the exact moment you left, with a shelf for recent games, favourites and each system.
-- **Saves:** nine slots with a picture of each moment, three automatic saves, rewind, 2× and run-ahead.
-- **Controls:** Controller Studio with 14 finishes and four arrangements, the right pad for each game, six-button controllers, light gun and mouse by touch, Team Player and 4-Way Play.
-- **Picture and sound:** Sharp, Smooth, Original, Composite blend and CRT; Game Gear frame and ghosting; Model 1 or Model 2 sound.
-- **Mega CD:** discs, multi-disc playlists, MSU-MD soundtracks and Sonic & Knuckles lock-on.
-- **Two phones:** play a friend over the same Wi-Fi or a hotspot, and send MegaGen to their phone.
+- The three automatic saves now only move along after the new save has been written, so a failed save can no longer wipe out the older ones.
+- Save & quit saves once instead of twice. If that save fails you can retry, leave without saving or keep playing.
+- Two-phone play: joining as the guest no longer writes over your own cartridge save or automatic saves. When the link ends you're put back in your own game exactly where you left it.
+- Two-phone play: if this phone can't load the other phone's game the link stops cleanly instead of carrying on out of step, and catch-up updates now always pair the right frame with the right moment.
+- Buttons and directions held when the menu opens are let go for every player, so nothing comes back on by itself after you resume.
 
-No games are included. Android 10 or later, 64-bit phones.
-
-Size: 2,377,099 bytes
-SHA-256: a9bc640ede83e641af57f9a03a1a73b1e58b40dc8106b79a0432d5e0f85d6e39
+Installs over the earlier version and keeps your games, saves and settings.
